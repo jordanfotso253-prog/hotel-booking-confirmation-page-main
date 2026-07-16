@@ -65,3 +65,11 @@ link.click();
 URL.revokeObjectURL(link.href);
 
 });
+
+document.querySelectorAll(".menu li").forEach(item=>{
+ item.addEventListener("click",function(){
+  document.querySelectorAll(".menu li").forEach(li=>li.classList.remove("active"));
+  this.classList.add("active");
+  if(window.innerWidth<900){sidebar.classList.remove("show");menuBtn.innerHTML='<i class="fa-solid fa-bars"></i>';}
+ });
+});
