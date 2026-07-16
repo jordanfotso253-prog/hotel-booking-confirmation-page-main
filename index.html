@@ -1,125 +1,197 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+<title>Maison Soleil</title>
 
-  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+<link rel="stylesheet" href="./hotel-booking.css">
 
-  <title>Frontend Mentor | Hotel booking confirmation page</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-  <style>
-    .attribution { font-size: 0.6875rem; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
 
-  <!-- Sidebar starts -->
+<div class="container">
 
-  Maison Soleil
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
 
-  <!-- Guest navigation -->
-  Your stay
-  1
-  The house
-  Around town
-  Breakfast
-  Messages
+        <div class="logo">
+            ☀️
+            <div>
+                <h2>Maison</h2>
+                <h2>Soleil</h2>
+            </div>
+        </div>
 
-  <!-- Local weather -->
-  Today in Cassis
-  27°
-  Sunny · light breeze
+        <ul class="menu">
+            <li class="active"><a href="#stay">
+                <i class="fa-solid fa-bed"></i>
+                Your stay
+                <span class="badge">1</span></a></li>
 
-  Est. 1987
-  Maison Soleil · 12 Rue des Oliviers · Cassis
-  © 2026 Maison Soleil
+            <li><a href="#info"><i class="fa-solid fa-house"></i>The house</a></li>
 
-  <!-- Sidebar ends -->
+            <li>
+                <i class="fa-solid fa-location-dot"></i>
+                Around town
+            </li>
 
-  <!-- Main content starts -->
+            <li>
+                <i class="fa-solid fa-utensils"></i>
+                Breakfast
+            </li>
 
-  Booking · Confirmed
-  Bienvenue, Lucia.
+            <li>
+                <i class="fa-regular fa-envelope"></i>
+                Messages
+            </li>
+        </ul>
 
-  Print receipt
-  Add to calendar
+        <div class="weather">
+            <p>TODAY IN CASSIS</p>
+            <h1>27°</h1>
+            <span>Sunny · light breeze</span>
+        </div>
 
-  <!-- Booking cards start -->
+        <div class="footer-info">
+            <p>EST. 1987</p>
+            <p>MAISON SOLEIL · 12 RUE DES OLIVIERS · CASSIS</p>
+            <p>© 2026 MAISON SOLEIL</p>
+        </div>
 
-  <!-- Receipt card -->
-  Receipt
-  № MS-2026
-  0421-AH
+    </aside>
 
-  Your stay
+    <!-- CONTENT -->
+    <main class="content">
 
-  Check in
-  25 Apr
-  Saturday · 15:00
+        <button id="menuBtn" class="menu-btn">
+            <i class="fa-solid fa-bars"></i>
+        </button>
 
-  Check out
-  29 Apr
-  Wednesday · 11:00
+        <div class="top">
 
-  Room · La Garrigue · 4 nights
-  € 620.00
-  Breakfast · 2 guests
-  € 96.00
-  Tourist tax
-  € 14.40
+            <div>
+                <small>BOOKING • CONFIRMED</small>
+                <h1>
+                    Bienvenue,
+                    <span>Lucia.</span>
+                </h1>
+            </div>
 
-  Total paid
-  € 730.40
+            <div class="buttons">
+                <button id="printBtn" class="outline">
+                    Print receipt
+                </button>
 
-  Paid · Wise · GBP
-  <!-- Barcode image -->
+                <button id="calendarBtn" class="dark">
+                    Add to calendar
+                </button>
+            </div>
 
-  <!-- Note from host card -->
-  Welcome
-  A note from your host, Margaux.
-  We're so glad you're coming. The shutters will be open, the lemonade cold, and the cat - Poivre - pretending not to notice you.
-  Room
-  La Garrigue
+        </div>
 
-  <!-- Booking cards end -->
+        <!-- CARDS -->
+        <section id="stay" class="hero">
 
-  <!-- Guest info row starts -->
+            <div class="receipt">
 
-  <!-- Arrival -->
-  Arrival
-  01
-  Check-in from 15:00
-  Sat, 25 April
-  Ring the brass bell by the blue door. If we're at the market, the key is in the terracotta pot by the olive tree.
+                <h3>Your stay</h3>
 
-  <!-- Wifi -->
-  Wifi
-  02
-  Le Soleil · Guest
-  Password below
-  Network
-  Le Soleil · Guest
-  Password
-  soleil-2026
-  Copy
+                <div class="dates">
+                    <div>
+                        <small>CHECK IN</small>
+                        <h2>25 Apr</h2>
+                    </div>
 
-  <!-- Breakfast -->
-  Breakfast
-  03
-  Served 8 - 10:30
-  On the terrace
-  Fresh figs, Marseille honey, pain au levain, and espresso. Gluten-free option? Leave a note the night before.
+                    <div>
+                        <small>CHECK OUT</small>
+                        <h2>29 Apr</h2>
+                    </div>
+                </div>
 
-  <!-- Guest info row ends -->
+                <hr>
 
-  <!-- Main content ends -->
+                <p>Room · La Garrigue ×4 nights</p>
+                <p>Breakfast ×2 guests</p>
 
-  <footer class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
-    Coded by <a href="#">Your Name Here</a>.
-  </footer>
+                <div class="total">
+                    €730.40
+                </div>
+
+            </div>
+
+            <div class="welcome-card">
+
+                <small>WELCOME CARD</small>
+
+                <h2>
+                    A note from your host,
+                    <br>
+                    Margaux.
+                </h2>
+
+                <p>
+                    We're so glad you're coming.
+                </p>
+
+                <h3>La Garrigue</h3>
+
+            </div>
+
+        </section>
+
+        <!-- INFO -->
+        <section id="info" class="info">
+
+            <div class="box">
+                <div class="box-top">
+                    <div class="icon-badge arrival">
+                        <i class="fa-solid fa-key"></i>
+                    </div>
+                    <span class="box-label">ARRIVAL</span>
+                    <span class="box-num">01</span>
+                </div>
+                <h2>Check-in from 15:00</h2>
+                <p>
+                    Ring the brass bell by the blue door.
+                </p>
+            </div>
+
+            <div class="box">
+                <div class="box-top">
+                    <div class="icon-badge wifi">
+                        <i class="fa-solid fa-wifi"></i>
+                    </div>
+                    <span class="box-label">WIFI</span>
+                    <span class="box-num">02</span>
+                </div>
+                <h2>Le Soleil · Guest</h2>
+                <p>Password: soleil-2026</p>
+            </div>
+
+            <div class="box">
+                <div class="box-top">
+                    <div class="icon-badge breakfast">
+                        <i class="fa-solid fa-mug-saucer"></i>
+                    </div>
+                    <span class="box-label">BREAKFAST</span>
+                    <span class="box-num">03</span>
+                </div>
+                <h2>Served 8-10:30</h2>
+                <p>Fresh figs and espresso.</p>
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
 </body>
 </html>
